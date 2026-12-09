@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - Universitas Nusantara Digital (Fiktif)</title>
+    <style>
+        /* Reset & Gaya Dasar */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Navigasi (Responsif) */
+        header {
+            background-color: #003366;
+            color: #fff;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+        nav a:hover {
+            color: #ffcc00;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 51, 102, 0.75), rgba(0, 51, 102, 0.75)), 
+                        url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;
+            color: #fff;
+            text-align: center;
+            padding: 5rem 1.5rem;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: 0 auto 2rem auto;
+        }
+        .btn {
+            background-color: #ffcc00;
+            color: #003366;
+            padding: 0.8rem 1.8rem;
+            border-radius: 5px;
+            font-weight: bold;
+            display: inline-block;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background-color: #e6b800;
+        }
+
+        /* Konten Utama (Grid Responsif) */
+        .container {
+            max-width: 1100px;
+            margin: 3rem auto;
+            padding: 0 1.5rem;
+        }
+        .section-title {
+            text-align: center;
+            margin-bottom: 2rem;
+            color: #003366;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        .card {
+            background: #fff;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 5px;
+            margin-bottom: 1rem;
+        }
+        .card h3 {
+            color: #003366;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #002244;
+            color: #ddd;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 3rem;
+            font-size: 0.9rem;
+        }
+        footer p {
+            margin-bottom: 0.5rem;
+        }
+        .disclaimer {
+            color: #ffcc00;
+            font-weight: bold;
+        }
+
+        /* Penyesuaian Layar HP */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+                gap: 1rem;
+            }
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navigasi (5 Halaman Wajib) -->
+    <header>
+        <div class="logo">UNUSDI</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="profil.html">Profil</a></li>
+                <li><a href="fakultas.html">Fakultas & Prodi</a></li>
+                <li><a href="pmb.html">Penerimaan (PMB)</a></li>
+                <li><a href="fasilitas.html">Fasilitas</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Bagian Utama (Hero) -->
+    <section class="hero">
+        <h1>Selamat Datang di Universitas Nusantara Digital</h1>
+        <p>Mencetak generasi unggul, inovatif, dan adaptif di era transformasi teknologi dan literasi digital.</p>
+        <a href="pmb.html" class="btn">Daftar Mahasiswa Baru 2027</a>
+    </section>
+
+    <!-- Sekilas Info Kampus -->
+    <main class="container">
+        <h2 class="section-title">Mengapa Memilih Kampus Kami?</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=600&q=80" alt="Fakultas Unggulan">
+                <h3>Fakultas & Prodi Terakreditasi</h3>
+                <p>Pilihan program studi relevan dengan kebutuhan industri masa depan, mulai dari Teknologi Informasi hingga Bisnis Digital.</p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=600&q=80" alt="Fasilitas Modern">
+                <h3>Fasilitas Kampus Modern</h3>
+                <p>Dilengkapi laboratorium komputer berstandar industri, perpustakaan digital, dan ruang kolaborasi mahasiswa.</p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=600&q=80" alt="Beasiswa dan PMB">
+                <h3>Jalur Masuk & Beasiswa</h3>
+                <p>Tersedia berbagai jalur seleksi masuk serta program beasiswa prestasi akademik maupun non-akademik.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer sesuai ketentuan tugas -->
+    <footer>
+        <p class="disclaimer">Dibuat untuk tugas mata kuliah Literasi Digital</p>
+        <p>&copy; 2026 Universitas Nusantara Digital (Unit Fiktif). Seluruh hak cipta dilindungi.</p>
+        <p>Sumber Gambar: Unsplash (Photo by Nathan Dumlao, Pang Yuhao, & Vasily Koloda)</p>
+    </footer>
+
+</body>
+</html>
