@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak | UIN Sunan Ampel Surabaya</title>
+  <link rel="stylesheet" href="CSS/kontak.css">
+</head>
+<body>
+
+  <header class="header">
+    <a class="logo" href="index.html">UINSA</a>
+
+    <nav aria-label="Navigasi utama">
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="fakultas&prodi.html">Fakultas &amp; Prodi</a></li>
+          <li><a href="penerimaanmaba.html">PMB</a></li>
+          <li><a href="berita.html">Berita</a></li>
+          <li><a href="fasilitas.html">Fasilitas</a></li>
+          <li><a class="aktif" href="kontak.html">Kontak</a></li>
+        </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="pembuka">
+      <span class="label">KONTAK KAMPUS</span>
+      <h1>Hubungi UIN Sunan Ampel Surabaya</h1>
+      <p>
+        Temukan informasi kontak kampus atau kirim pertanyaan melalui
+        formulir di halaman ini.
+      </p>
+    </section>
+
+    <section class="isi-kontak">
+      <div class="informasi">
+        <h2>Informasi Kontak</h2>
+        <p class="pengantar">
+          Berikut informasi umum UIN Sunan Ampel Surabaya.
+        </p>
+
+        <article class="kartu-kontak">
+          <span class="ikon">📍</span>
+          <div>
+            <h3>Alamat</h3>
+            <p>Jl. Jend. A. Yani No. 117, Surabaya 60237</p>
+          </div>
+        </article>
+
+        <article class="kartu-kontak">
+          <span class="ikon">☎</span>
+          <div>
+            <h3>Telepon</h3>
+            <p>(031) 8410298</p>
+          </div>
+        </article>
+
+        <article class="kartu-kontak">
+          <span class="ikon">✉</span>
+          <div>
+            <h3>Email</h3>
+            <p><a href="mailto:humas@uinsby.ac.id">humas@uinsby.ac.id</a></p>
+          </div>
+        </article>
+
+        <a class="tautan-situs"
+           href="https://www.uinsa.ac.id/"
+           target="_blank"
+           rel="noopener noreferrer">
+          Kunjungi situs UINSA ↗
+        </a>
+      </div>
+
+      <div class="formulir">
+        <h2>Kirim Pertanyaan</h2>
+        <p class="pengantar">
+          Isi formulir berikut untuk menuliskan pertanyaan.
+        </p>
+
+        <form>
+          <div class="baris-form">
+            <div class="kolom-form">
+              <label for="nama">Nama lengkap</label>
+              <input type="text" id="nama" name="nama"
+                     placeholder="Nama kamu">
+            </div>
+
+            <div class="kolom-form">
+              <label for="email">Alamat email</label>
+              <input type="email" id="email" name="email"
+                     placeholder="nama@email.com">
+            </div>
+          </div>
+
+          <div class="kolom-form">
+            <label for="topik">Topik pertanyaan</label>
+            <select id="topik" name="topik">
+              <option value="">Pilih topik</option>
+              <option>Informasi kampus</option>
+              <option>Fakultas dan program studi</option>
+              <option>Penerimaan mahasiswa baru</option>
+              <option>Lainnya</option>
+            </select>
+          </div>
+
+          <div class="kolom-form">
+            <label for="pesan">Pesan</label>
+            <textarea id="pesan" name="pesan" rows="5"
+                      placeholder="Tuliskan pertanyaanmu di sini"></textarea>
+          </div>
+
+          <button type="button">Kirim Pesan</button>
+          <p class="catatan-form">
+            Formulir ini merupakan contoh tampilan dan belum mengirim pesan.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Website ini dibuat untuk tugas mata kuliah Literasi Digital dan bukan website resmi UINSA.</p>
+  </footer>
+
+</body>
+</html>
