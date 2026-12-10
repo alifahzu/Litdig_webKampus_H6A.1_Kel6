@@ -328,14 +328,14 @@ nav ul li a:hover {
 footer {
     background-color: #064832;
     color: white;
-    margin-top: 50px;
+    margin: 0;
 }
 
 .footer-content {
     display: grid;
     grid-template-columns: 2fr 1fr 1fr;
     gap: 40px;
-    padding: 40px 8%;
+    padding: 5px 8%;
 }
 
 .footer-content h2 {
@@ -349,15 +349,17 @@ footer {
 
 .footer-content p {
     font-size: 13px;
-    line-height: 2;
+    line-height: 1.8;
     color: #ddd;
 }
 
 .copyright {
-    border-top: 1px solid #477463;
+    border-top: none;
     text-align: center;
-    padding: 20px;
-    font-size: 13px;
+    padding: 8px 8% 12px;
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.4;
 }
 
 /* RESPONSIVE */
