@@ -1,0 +1,256 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f8fc;
+  color: #17243a;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  min-height: 76px;
+  padding: 16px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background: #fff;
+  border-bottom: 1px solid #e4eaf2;
+}
+
+.logo {
+  color: #1756a9;
+  font-size: 23px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.header nav a {
+  color: #536176;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.header nav a:hover,
+.header nav a.aktif {
+  color: #1756a9;
+}
+
+.pembuka {
+  padding: 52px 7%;
+  color: white;
+  background: linear-gradient(120deg, #124b91, #2878c7);
+  text-align: center;
+}
+
+.label {
+  color: #d8eaff;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+.pembuka h1 {
+  margin: 14px 0 10px;
+  font-size: clamp(30px, 5vw, 44px);
+}
+
+.pembuka p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #edf5ff;
+  line-height: 1.7;
+}
+
+.isi-kontak {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 42px 24px 58px;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 28px;
+}
+
+.informasi,
+.formulir {
+  padding: 28px;
+  background: #fff;
+  border: 1px solid #e3eaf2;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(30, 55, 90, 0.06);
+}
+
+.informasi h2,
+.formulir h2 {
+  margin: 0 0 8px;
+  font-size: 22px;
+}
+
+.pengantar {
+  margin: 0 0 22px;
+  color: #68778c;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.kartu-kontak {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 14px;
+  padding: 16px;
+  background: #f8faff;
+  border: 1px solid #e7edf5;
+  border-radius: 12px;
+}
+
+.ikon {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  flex: 0 0 38px;
+  place-items: center;
+  background: #eaf2ff;
+  border-radius: 10px;
+}
+
+.kartu-kontak h3 {
+  margin: 1px 0 6px;
+  font-size: 15px;
+}
+
+.kartu-kontak p,
+.kartu-kontak a {
+  margin: 0;
+  color: #627188;
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.kartu-kontak a {
+  color: #1756a9;
+  text-decoration: none;
+}
+
+.tautan-situs {
+  display: inline-block;
+  margin-top: 8px;
+  color: #1756a9;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.baris-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.kolom-form {
+  margin-bottom: 16px;
+}
+
+.kolom-form label {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.kolom-form input,
+.kolom-form select,
+.kolom-form textarea {
+  width: 100%;
+  padding: 12px;
+  color: #17243a;
+  background: #fff;
+  border: 1px solid #d8e1ec;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 14px;
+}
+
+.kolom-form textarea {
+  resize: vertical;
+}
+
+.kolom-form input:focus,
+.kolom-form select:focus,
+.kolom-form textarea:focus {
+  outline: 2px solid #b9d5ff;
+  border-color: #2878c7;
+}
+
+.formulir button {
+  width: 100%;
+  padding: 13px;
+  color: #fff;
+  background: #2164d8;
+  border: 0;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.formulir button:hover {
+  background: #174fae;
+}
+
+.catatan-form {
+  margin: 10px 0 0;
+  color: #7b8798;
+  font-size: 12px;
+  text-align: center;
+  line-height: 1.5;
+}
+
+.footer {
+  padding: 20px 7%;
+  color: #68778c;
+  background: #fff;
+  border-top: 1px solid #e4eaf2;
+  font-size: 13px;
+  text-align: center;
+}
+
+.footer p {
+  margin: 0;
+}
+
+@media (max-width: 760px) {
+  .header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .header nav {
+    gap: 14px;
+  }
+
+  .isi-kontak {
+    grid-template-columns: 1fr;
+    padding: 28px 16px 42px;
+  }
+}
+
+@media (max-width: 480px) {
+  .baris-form {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .informasi,
+  .formulir {
+    padding: 22px;
+  }
+}

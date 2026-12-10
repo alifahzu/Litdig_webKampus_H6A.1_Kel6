@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #2c3531;
+    background-color: #f4f7f5;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+header {
+    background-color: #0b5336;
+    color: #ffffff;
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+header h1 {
+    font-size: 1.4rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+nav a:hover {
+    color: #f4c430;
+}
+
+main {
+    max-width: 1000px;
+    margin: 2.5rem auto;
+    padding: 0 1.5rem;
+}
+
+main > section:first-child {
+    background-color: #0b5336;
+    color: #ffffff;
+    text-align: center;
+    padding: 2.5rem 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+
+main > section:first-child h2 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+main > section:not(:first-child) {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    margin-bottom: 2rem;
+}
+
+main > section:not(:first-child) h3 {
+    color: #0b5336;
+    margin-bottom: 1rem;
+    padding-bottom: 0.3rem;
+    border-bottom: 2px solid #f4c430;
+    display: inline-block;
+}
+
+main > section:not(:first-child) p {
+    margin-bottom: 1rem;
+    text-align: justify;
+}
+
+main > section:not(:first-child) img {
+    width: 100%;
+    max-width: 500px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+h4 {
+    color: #0b5336;
+    margin-top: 1rem;
+    margin-bottom: 0.4rem;
+}
+
+ul {
+    padding-left: 1.4rem;
+    margin-bottom: 1rem;
+}
+
+li {
+    margin-bottom: 0.5rem;
+}
+
+footer {
+    background-color: #073623;
+    color: #e0e8e4;
+    text-align: center;
+    padding: 2rem 1rem;
+    margin-top: 3rem;
+    font-size: 0.9rem;
+}
+
+footer hr {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin-bottom: 1rem;
+}
+
+footer p {
+    margin-bottom: 0.5rem;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    main > section:first-child h2 {
+        font-size: 1.5rem;
+    }
+
+    main > section:not(:first-child) {
+        padding: 1.25rem;
+    }
+}
