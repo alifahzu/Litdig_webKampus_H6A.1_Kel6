@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fakultas dan Program Studi - UINSA</title>
-    <link rel="stylesheet" href="CSS/fakultas&prodi.css">
+    <link rel="stylesheet" href="CSS/fakultas&amp;prodi.css">
 </head>
 <body>
 
@@ -38,13 +38,15 @@
     </div>
 
     <div class="faculty-grid">
+        .faculty-grid {display: grid;
+        }
 
         <article class="faculty-card">
             <div class="faculty-icon">📚</div>
             <h3>Fakultas Adab dan Humaniora</h3>
             <p>Bidang bahasa, sastra, sejarah, dan kebudayaan.</p>
             <h4>Contoh Program Studi:</h4>
-            <ul>
+            <ul class="prodi-list">
                 <li>Bahasa dan Sastra Arab</li>
                 <li>Sastra Inggris</li>
                 <li>Sastra Indonesia</li>
@@ -57,7 +59,7 @@
             <h3>Fakultas Dakwah dan Komunikasi</h3>
             <p>Bidang komunikasi, dakwah, dan pemberdayaan masyarakat.</p>
             <h4>Contoh Program Studi:</h4>
-            <ul>
+            <ul class="prodi-list">
                 <li>Ilmu Komunikasi</li>
                 <li>Komunikasi dan Penyiaran Islam</li>
                 <li>Manajemen Dakwah</li>
@@ -71,7 +73,7 @@
             <h3>Fakultas Syariah dan Hukum</h3>
             <p>Bidang hukum Islam dan hukum dalam kehidupan masyarakat.</p>
             <h4>Contoh Program Studi:</h4>
-            <ul>
+            <ul class="prodi-list">
                 <li>Hukum Keluarga Islam</li>
                 <li>Hukum</li>
                 <li>Hukum Ekonomi Syariah</li>
@@ -83,7 +85,7 @@
             <h3>Fakultas Tarbiyah dan Keguruan</h3>
             <p>Bidang pendidikan dan pengembangan tenaga pendidik.</p>
             <h4>Contoh Program Studi:</h4>
-            <ul>
+            <ul class="prodi-list">
                 <li>Pendidikan Agama Islam</li>
                 <li>Pendidikan Bahasa Inggris</li>
                 <li>Pendidikan Matematika</li>
@@ -97,7 +99,7 @@
             <h3>Fakultas Ushuluddin dan Filsafat</h3>
             <p>Bidang pemikiran Islam, filsafat, dan kajian keagamaan.</p>
             <h4>Contoh Program Studi:</h4>
-            <ul>
+            <ul class="prodi-list">
                 <li>Studi Agama-Agama</li>
                 <li>Aqidah dan Filsafat Islam</li>
                 <li>Ilmu Al-Qur'an dan Tafsir</li>
@@ -110,7 +112,7 @@
             <h3>Fakultas Sains dan Teknologi</h3>
             <p>Bidang sains, teknologi, dan pengembangan inovasi.</p>
             <h4>Contoh Program Studi:</h4>
-            <ul>
+            <ul class="prodi-list">
                 <li>Sistem Informasi</li>
                 <li>Arsitektur</li>
                 <li>Matematika</li>
@@ -126,7 +128,7 @@
             <h3>Fakultas Ilmu Sosial dan Ilmu Politik</h3>
             <p>Bidang sosial, politik, dan hubungan masyarakat.</p>
             <h4>Contoh Program Studi:</h4>
-            <ul>
+            <ul class="prodi-list">
                 <li>Sosiologi</li>
                 <li>Ilmu Politik</li>
                 <li>Hubungan Internasional</li>
@@ -138,7 +140,7 @@
             <h3>Fakultas Psikologi dan Kesehatan</h3>
             <p>Bidang psikologi dan pengembangan kesehatan masyarakat.</p>
             <h4>Contoh Program Studi:</h4>
-            <ul>
+            <ul class="prodi-list">
                 <li>Psikologi</li>
                 <li>Gizi</li>
             </ul>
@@ -149,7 +151,7 @@
             <h3>Fakultas Ekonomi dan Bisnis Islam</h3>
             <p>Bidang ekonomi, bisnis, dan keuangan berbasis Islam.</p>
             <h4>Contoh Program Studi:</h4>
-            <ul>
+            <ul class="prodi-list">
                 <li>Manajemen</li>
                 <li>Akuntansi</li>
                 <li>Ilmu Ekonomi</li>
@@ -165,8 +167,7 @@
             Untuk melihat daftar program studi dan informasi penerimaan
             mahasiswa terbaru, silakan kunjungi website resmi UINSA.
         </p>
-        <a href="https://uinsa.ac.id/" target="_blank" class="btn">
-            Kunjungi Website UINSA
+        <a href="https://uinsa.ac.id/" target="_blank" rel="noopener noreferrer" class="btn">
         </a>
     </div>
 </main>
