@@ -195,12 +195,27 @@ nav a.active {
 /* FOOTER */
 
 footer {
-    background: #064e3b;
+    background-color: #064e3b;
     color: white;
     text-align: center;
     padding: 20px;
     margin-top: 50px;
     font-size: 14px;
+    footer {
+    background-color: #064e3b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+
+footer p {
+    margin: 5px 0;
+}
 }
 
 /* RESPONSIVE */

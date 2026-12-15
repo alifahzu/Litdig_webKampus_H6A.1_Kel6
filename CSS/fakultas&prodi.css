@@ -2,7 +2,58 @@
 /* =================================
    FAKULTAS & PRODI - UINSA
 ================================= */
+/* Header */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 18px 25px;
+    background: linear-gradient(135deg, #064e3b, #08734f);
+    color: white;
+}
 
+/* Logo */
+.logo h2 {
+    font-size: 22px;
+    margin-bottom: 3px;
+}
+
+.logo span {
+    display: block;
+    font-size: 13px;
+    color: #e2eee7;
+}
+
+/* Navigasi */
+.header nav {
+    display: flex;
+    gap: 20px;
+}
+
+.header nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.header nav a:hover,
+.header nav a.active {
+    color: #f2c94c;
+}
+
+/* Tampilan HP */
+@media (max-width: 600px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
 * {
     margin: 0;
     padding: 0;
