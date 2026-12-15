@@ -134,6 +134,15 @@ body {
     font-size: 19px;
     margin-bottom: 15px;
 }
+.faculty-icon {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.faculty-card h4 {
+    margin: 15px 0 8px;
+    color: #333;
+}
 
 /* Daftar program studi */
 .prodi-list {
@@ -177,17 +186,42 @@ body {
 
 /* Responsive */
 @media (max-width: 900px) {
-    .fakultas-grid {
+    .faculty-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
 @media (max-width: 600px) {
-    .fakultas-grid {
+    .faculty-grid {
         grid-template-columns: 1fr;
     }
 
-    .page-header h1 {
+    .page-banner h1 {
         font-size: 27px;
     }
+}
+.more-info {
+    margin-top: 40px;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.more-info h3 {
+    color: #075c42;
+    margin-bottom: 10px;
+}
+
+footer {
+    background-color: #064e3b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 0;
 }
